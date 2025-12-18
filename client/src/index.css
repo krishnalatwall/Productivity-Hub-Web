@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-family-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --color-notion-bg: #ffffff;
+  --color-notion-sidebar: #f7f6f3;
+  --color-notion-hover: #efefef;
+  --color-notion-border: #e3e3e3;
+  --color-notion-text: #37352f;
+  --color-notion-text-light: #9b9a97;
+  --color-notion-accent: #2eaadc;
+  --color-notion-red: #eb5757;
+  --color-notion-green: #0f7b6c;
+  --color-notion-orange: #d9730d;
+  --color-notion-yellow: #dfab01;
+  --color-notion-purple: #9065b0;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  color: var(--color-notion-text);
+  background: var(--color-notion-bg);
+}
+
+::selection {
+  background: rgba(46, 170, 220, 0.3);
+}
+
+/* 3D Card Effects */
+.card-3d {
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+.card-3d:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* Smooth transitions */
+.transition-smooth {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Sidebar animations */
+.sidebar-item {
+  transition: all 0.15s ease;
+}
+.sidebar-item:hover {
+  background: var(--color-notion-hover);
+  transform: translateX(2px);
+}
+
+/* Priority colors */
+.priority-high { color: var(--color-notion-red); }
+.priority-medium { color: var(--color-notion-orange); }
+.priority-low { color: var(--color-notion-green); }
+
+/* Floating button */
+.fab {
+  box-shadow: 0 4px 14px rgba(46, 170, 220, 0.4);
+  transition: all 0.2s ease;
+}
+.fab:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(46, 170, 220, 0.5);
+}
+
+/* Auto-expanding textarea */
+.auto-expand {
+  field-sizing: content;
+  min-height: 100px;
+}
